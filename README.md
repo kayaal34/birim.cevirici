@@ -48,13 +48,18 @@ Modern C# MAUI uygulaması ile **13 farklı kategoride** matematiksel birimleri 
 
 ### 1. Repository'yi Klonlayın
 ```bash
-git clone https://github.com/yourusername/UnitConverterApp.git
-cd UnitConverterApp
+git clone https://github.com/kayaal34/birim.cevirici.git
+cd birim.cevirici
 ```
 
 ### 2. Bağımlılıkları Yükleyin
 ```bash
 dotnet restore
+```
+
+### Testleri çalıştırın
+```bash
+dotnet test tests/UnitConverterApp.Tests
 ```
 
 ### 3. Windows'ta Çalıştırın
